@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>云翼无人机 · 让每一次飞行都精准可靠</title>
+<link rel="stylesheet" href="https://miaoda.feishu.cn/fonts/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ===== 导航 ===== -->
+<header>
+  <div class="container nav">
+    <a class="logo" href="#top">
+      <span class="mark">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#06121f" stroke-width="2" stroke-linecap="round">
+          <circle cx="12" cy="12" r="3"/><path d="M4 4l4 4M20 4l-4 4M4 20l4-4M20 20l-4-4"/>
+        </svg>
+      </span>
+      <span>云翼无人机</span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#scenes">应用场景</a>
+      <a href="#features">核心优势</a>
+      <a href="#models">机型产品</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+    <div style="display:flex;align-items:center;gap:12px">
+      <a class="btn btn-primary" href="#contact"><span>预约试飞</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="菜单">
+        <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#e8eefc" stroke-width="2" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ===== Hero ===== -->
+<section class="hero" id="top">
+  <div class="container hero-grid">
+    <div>
+      <span class="tag"><span class="dot"></span><span>专业级行业无人机 · 全场景解决方案</span></span>
+      <h1>让每一次飞行<br><span class="hl">精准、安全、高效</span></h1>
+      <p class="lead">从航拍摄影到电力巡检，从农业植保到应急救援，云翼系列无人机搭载智能飞控、避障感知与高清图传，为行业客户提供可靠的空中作业平台。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#models"><span>查看机型</span></a>
+        <a class="btn btn-ghost" href="#scenes"><span>了解场景</span></a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><b><span data-count="120">0</span> 分钟</b><small>最长续航</small></div>
+        <div class="stat"><b><span data-count="8">0</span> 公里</b><small>图传距离</small></div>
+        <div class="stat"><b><span data-count="3000">0</span>+</b><small>服务客户</small></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="orbit o1"></div>
+      <div class="orbit o2"></div>
+      <div class="drone-card">
+        <svg class="drone-svg" viewBox="0 0 400 300" fill="none">
+          <!-- 机架 -->
+          <g stroke="#9db0d4" stroke-width="6" stroke-linecap="round">
+            <path d="M200 150 L110 95 M200 150 L290 95 M200 150 L110 205 M200 150 L290 205"/>
+          </g>
+          <!-- 旋翼 -->
+          <g>
+            <ellipse cx="110" cy="90" rx="52" ry="10" fill="#22d3ee" opacity=".18"/>
+            <ellipse cx="290" cy="90" rx="52" ry="10" fill="#22d3ee" opacity=".18"/>
+            <ellipse cx="110" cy="210" rx="52" ry="10" fill="#3b82f6" opacity=".18"/>
+            <ellipse cx="290" cy="210" rx="52" ry="10" fill="#3b82f6" opacity=".18"/>
+          </g>
+          <!-- 机身 -->
+          <rect x="160" y="125" width="80" height="50" rx="18" fill="#1c2748" stroke="#22d3ee" stroke-width="2"/>
+          <circle cx="200" cy="150" r="12" fill="#22d3ee"/>
+          <!-- 云台相机 -->
+          <rect x="185" y="175" width="30" height="22" rx="6" fill="#0f1629" stroke="#9db0d4" stroke-width="2"/>
+          <circle cx="200" cy="186" r="7" fill="#3b82f6"/>
+          <!-- 信号灯 -->
+          <circle cx="110" cy="90" r="6" fill="#22d3ee"/>
+          <circle cx="290" cy="90" r="6" fill="#22d3ee"/>
+          <circle cx="110" cy="210" r="6" fill="#3b82f6"/>
+          <circle cx="290" cy="210" r="6" fill="#3b82f6"/>
+          <!-- 地面网格线 -->
+          <g stroke="rgba(120,160,255,.15)" stroke-width="1">
+            <path d="M40 270 L360 270"/>
+            <path d="M80 285 L320 285"/>
+          </g>
+        </svg>
+        <div class="flight-info">
+          <span>高度 <b>120 m</b></span>
+          <span>速度 <b>15 m/s</b></span>
+          <span>信号 <b>良好</b></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 应用场景 ===== -->
+<section id="scenes">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">APPLICATION</div>
+      <h2>覆盖六大行业应用场景</h2>
+      <p>标准化作业流程搭配定制化载荷，满足不同行业的空中作业需求。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>
+          </svg>
+        </div>
+        <h3>航拍测绘</h3>
+        <p>高精度正射影像与倾斜摄影建模，支持地形测绘、城市建模与工程进度对比。</p>
+      </div>
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M13 2L4 14h6l-1 8 9-12h-6z"/>
+          </svg>
+        </div>
+        <h3>电力巡检</h3>
+        <p>红外测温与可见光双光载荷，自主巡查输电线路、杆塔与变电站缺陷。</p>
+      </div>
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 22s-7-6-7-11a7 7 0 0114 0c0 5-7 11-7 11z"/><circle cx="12" cy="11" r="2.5"/>
+          </svg>
+        </div>
+        <h3>农业植保</h3>
+        <p>大载重喷洒与播撒方案，变量施药、均匀覆盖，降低人工与药剂成本。</p>
+      </div>
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9"/><path d="M12 8v4l3 2"/>
+          </svg>
+        </div>
+        <h3>应急救援</h3>
+        <p>火情勘察、失联搜救与夜间照明，快速抵达人难以进入的复杂地形。</p>
+      </div>
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M3 7h11v10H3zM14 10h4l3 3v4h-7"/>
+          </svg>
+        </div>
+        <h3>物流运输</h3>
+        <p>轻小型物资吊运与末端配送，支持定点悬停抛投与任务航线规划。</p>
+      </div>
+      <div class="card">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="3.5"/>
+          </svg>
+        </div>
+        <h3>影视创作</h3>
+        <p>电影级航拍画质与稳定云台，满足宣传片、赛事活动与直播的镜头需求。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 核心优势 ===== -->
+<section id="features" style="background:var(--bg-2)">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">CORE ADVANTAGES</div>
+      <h2>为专业飞行而生</h2>
+      <p>从飞控算法到机身结构，每一项设计都围绕安全、稳定与作业效率展开。</p>
+    </div>
+    <div class="grid-2">
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/></svg>
+        </div>
+        <div><h3>全向避障感知</h3><p>多目视觉与雷达融合，前后左右上下全向探测，复杂环境下自动绕行或悬停。</p></div>
+      </div>
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M12 6v6l4 2"/><circle cx="12" cy="12" r="9"/></svg>
+        </div>
+        <div><h3>长续航与快拆电池</h3><p>智能电池电量管理，单架次最长约 120 分钟，快充快拆支持多架次连续作业。</p></div>
+      </div>
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3"/></svg>
+        </div>
+        <div><h3>高清数字图传</h3><p>低延迟高清图传最远 8 公里，画面实时回传地面站，弱网环境依然稳定连接。</p></div>
+      </div>
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M4 19V9M10 19V5M16 19v-8M22 19H2"/></svg>
+        </div>
+        <div><h3>智能航线规划</h3><p>点航迹、带状航迹与仿地飞行一键生成，支持断点续飞与任务自动复飞。</p></div>
+      </div>
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M12 2l2.5 6.5L21 11l-6.5 2.5L12 20l-2.5-6.5L3 11l6.5-2.5z"/></svg>
+        </div>
+        <div><h3>模块化载荷</h3><p>云台相机、红外热成像、喊话器、探照灯与抛投器快拆更换，一机多用。</p></div>
+      </div>
+      <div class="feature">
+        <div class="icon-box">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#22d3ee" stroke-width="2" stroke-linecap="round"><path d="M17 21v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M21 21v-2a4 4 0 00-3-3.87"/></svg>
+        </div>
+        <div><h3>编队协同能力</h3><p>支持多机编队航线同步，适用于灯光表演、大面积作业与空地协同任务。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 机型产品 ===== -->
+<section id="models">
+  <div class="container">
+    <div class="section-head">
+      <div class="eyebrow">MODELS</div>
+      <h2>主力机型一览</h2>
+      <p>覆盖便携航拍到行业重载，按任务需求选择合适的空中平台。</p>
+    </div>
+    <div class="grid-3">
+      <div class="card model">
+        <div class="thumb">
+          <svg width="150" height="110" viewBox="0 0 200 140" fill="none">
+            <g stroke="#9db0d4" stroke-width="4" stroke-linecap="round"><path d="M100 70 L55 45 M100 70 L145 45 M100 70 L55 95 M100 70 L145 95"/></g>
+            <ellipse cx="55" cy="42" rx="26" ry="5" fill="#22d3ee" opacity=".2"/>
+            <ellipse cx="145" cy="42" rx="26" ry="5" fill="#22d3ee" opacity=".2"/>
+            <ellipse cx="55" cy="98" rx="26" ry="5" fill="#3b82f6" opacity=".2"/>
+            <ellipse cx="145" cy="98" rx="26" ry="5" fill="#3b82f6" opacity=".2"/>
+            <rect x="80" y="58" width="40" height="24" rx="10" fill="#1c2748" stroke="#22d3ee" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>云翼 Mini 2</h3>
+        <p>便携航拍机型，折叠机身轻松随行，适合日常记录与短途创作。</p>
+        <div class="tag-list"><i>续航 38 分钟</i><i>4K 影像</i><i>轻便折叠</i></div>
+        <div class="price"><b>¥ 4,999 起</b><a class="btn btn-ghost" href="#contact"><span>咨询</span></a></div>
+      </div>
+      <div class="card model">
+        <div class="thumb">
+          <svg width="150" height="110" viewBox="0 0 200 140" fill="none">
+            <g stroke="#9db0d4" stroke-width="4" stroke-linecap="round"><path d="M100 70 L50 40 M100 70 L150 40 M100 70 L50 100 M100 70 L150 100"/></g>
+            <ellipse cx="50" cy="36" rx="30" ry="6" fill="#22d3ee" opacity=".22"/>
+            <ellipse cx="150" cy="36" rx="30" ry="6" fill="#22d3ee" opacity=".22"/>
+            <ellipse cx="50" cy="104" rx="30" ry="6" fill="#3b82f6" opacity=".22"/>
+            <ellipse cx="150" cy="104" rx="30" ry="6" fill="#3b82f6" opacity=".22"/>
+            <rect x="76" y="55" width="48" height="30" rx="12" fill="#1c2748" stroke="#22d3ee" stroke-width="1.5"/>
+            <rect x="88" y="85" width="24" height="16" rx="4" fill="#0f1629" stroke="#9db0d4" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>云翼 Pro 行业版</h3>
+        <p>测绘巡检主力平台，双光载荷与全向避障，面向工程与能源行业。</p>
+        <div class="tag-list"><i>续航 70 分钟</i><i>红外双光</i><i>全向避障</i></div>
+        <div class="price"><b>¥ 19,800 起</b><a class="btn btn-ghost" href="#contact"><span>咨询</span></a></div>
+      </div>
+      <div class="card model">
+        <div class="thumb">
+          <svg width="150" height="110" viewBox="0 0 200 140" fill="none">
+            <g stroke="#9db0d4" stroke-width="5" stroke-linecap="round"><path d="M100 70 L45 38 M100 70 L155 38 M100 70 L45 102 M100 70 L155 102"/></g>
+            <ellipse cx="45" cy="34" rx="34" ry="7" fill="#3b82f6" opacity=".22"/>
+            <ellipse cx="155" cy="34" rx="34" ry="7" fill="#3b82f6" opacity=".22"/>
+            <ellipse cx="45" cy="106" rx="34" ry="7" fill="#22d3ee" opacity=".22"/>
+            <ellipse cx="155" cy="106" rx="34" ry="7" fill="#22d3ee" opacity=".22"/>
+            <rect x="70" y="52" width="60" height="36" rx="14" fill="#1c2748" stroke="#22d3ee" stroke-width="1.5"/>
+            <rect x="78" y="90" width="44" height="14" rx="4" fill="#0f1629" stroke="#9db0d4" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <h3>云翼 Heavy 重载版</h3>
+        <p>大载重六旋翼平台，支持植保喷洒、物资吊运与大型任务载荷挂载。</p>
+        <div class="tag-list"><i>载重 20 kg</i><i>长航时</i><i>多载荷扩展</i></div>
+        <div class="price"><b>¥ 59,800 起</b><a class="btn btn-ghost" href="#contact"><span>咨询</span></a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 数据带 ===== -->
+<section style="padding-top:0">
+  <div class="container">
+    <div class="band">
+      <div><div class="num"><span data-count="3000">0</span>+</div><div class="lbl">累计服务客户</div></div>
+      <div><div class="num"><span data-count="120">0</span> 万</div><div class="lbl">飞行架次</div></div>
+      <div><div class="num"><span data-count="26">0</span> 省</div><div class="lbl">覆盖服务区域</div></div>
+      <div><div class="num"><span data-count="98">0</span>%</div><div class="lbl">任务完成率</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA ===== -->
+<section id="contact">
+  <div class="container">
+    <div class="cta">
+      <h2>准备好开启你的空中作业了吗？</h2>
+      <p>提交需求后，行业顾问将为你推荐机型、规划方案，并安排现场演示与试飞。</p>
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a class="btn btn-primary" href="mailto:hello@example.com"><span>联系销售顾问</span></a>
+        <a class="btn btn-ghost" href="tel:400-000-0000"><span>拨打咨询热线</span></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 页脚 ===== -->
+<footer>
+  <div class="container foot">
+    <div>© 2026 云翼无人机 · 本页面为演示站点，产品与价格均为示例数据</div>
+    <div class="foot-links">
+      <a href="#scenes">应用场景</a>
+      <a href="#features">核心优势</a>
+      <a href="#models">机型产品</a>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
